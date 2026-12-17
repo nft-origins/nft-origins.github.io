@@ -4,24 +4,20 @@ title: NFT Origins
 description: Explore early NFT history through research timelines of hashed Bitcoin collectibles, pre-Ordinals onchain NFTs, and 0xmons AI artwork on Ethereum.
 ---
 
-NFT Origins documents early blockchain collectibles and NFT history, with research timelines covering Bitcoin and Ethereum. Explore the artwork, dates, and transaction records behind early hashed collectibles, fully onchain NFTs, and AI art.
+NFT Origins documents early blockchain collectibles, with research timelines covering early NFTs on Bitcoin and Ethereum. 
 
-## Explore the timelines
+There is a specific focus here on NFTs made by those that had the foresight of long term storage in mind - either through hashing onchain, or putting the works fully onchain. 
 
-- [First Hashed Bitcoin NFTs (2015–2019)](/timelines/first-hashed-bitcoin-nfts/) — early Bitcoin collectibles with cryptographic evidence linking tokens to their artwork or files.
-- [Pre-Ordinals Onchain Bitcoin NFTs (2021–2022)](/timelines/pre-ordinals-onchain-bitcoin-nfts/) — Bitcoin NFTs with media stored onchain before Ordinals.
-- [0xmons Onchain in Early 2021](/timelines/0xmons-onchain-in-early-2021/) — 83 GAN animation artworks placed onchain on Ethereum before 9 August 2021.
+Note: where available, each timeline displays the original onchain or hash-matching file. Exceptions are identified in the notes.
 
-[Browse all NFT history timelines](/timelines/).
+## Bitcoin NFT timelines
 
-## About
+- [First Hashed Bitcoin NFTs (2015-2019):](/first-hashed-bitcoin-nfts/) ~99% of early Bitcoin NFTs lacked cryptographic proof linking them to the data/art they represented. This table is about the ~1%.
 
-In the strict sense, an NFT is a unique 1/1 token representing ownership of something (art etc).
+- [Pre-Ordinals Onchain Bitcoin NFTs (2021-2022):](/pre-ordinals-onchain-bitcoin-nfts/) - Before the first Ordinals inscription (14th December 2022) there was already a small batch of entirely onchain Bitcoin NFTs...
 
-In common usage, however, it's used to refer to any kind of collectible tokenized asset, nonfungible or not, that is both not a currency and represents ownership of something more than just the token itself.
+## Ethereum NFT timelines
 
-For example, semi-fungible Bitcoin collectibles were first popularized by Spells of Genesis, before exploding in popularity on Ethereum post-ERC-1155 standard.
+- [0xmons Onchain in Early 2021:](/0xmons-onchain-in-early-2021/) - Only 83 0xmons had their full GAN animations onchain before Nahiko released XOR (first neural net onchain) on the 9th August 2021, making them the first-ever onchain AI artworks.
 
-The key point is that **NFTs are ownable, tradable tokens that represent something**.
 
-The entries in these timelines therefore go by the earliest date where the NFT itself fully existed; it could be owned, it could be traded (except soulbound tokens) & it represented something.
