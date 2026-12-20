@@ -68,98 +68,102 @@ title: First Hashed Bitcoin NFTs (2015-2019)
             <span aria-hidden="true">/</span>
             <span aria-current="page">First Hashed Bitcoin NFTs (2015-2019)</span>
         </nav>
-    <div class="row pb-2 align-items-center">
-        <div class="col">
-            <h1 class="page-title">First Hashed Bitcoin NFTs (2015-2019)</h1>
-        </div>
-    </div>
-
-    <div class="pb-3">
-        <h6>
-            ~99% of early Bitcoin NFTs lacked cryptographic proof linking them to the data/art they represented. This
-            table is about the ~1%.
-        </h6>
-    </div>
-
-    <div class="pb-3">
-        <small>
-            🔒 = supply locked. &nbsp; ✅ = asset hashed + matching file shown. &nbsp; 🔈 = broadcast hash (unlinked to
-            asset). &nbsp; ⚠️ = non-matching file shown. &nbsp; 🚫 = file completely lost/unknown or other major flaw.
-        </small>
-    </div>
-
-    <div class="filter-stack">
-        <div>
-            <label class="visually-muted small mb-1" for="yearFilter">Filter by year</label>
-            <select id="yearFilter" class="form-select form-select-sm bg-dark text-white border-secondary">
-                <option value="">All Years</option>
-                <option value="2015">2015</option>
-                <option value="2016">2016</option>
-                <option value="2017">2017</option>
-                <option value="2018">2018</option>
-                <option value="2019">2019</option>
-            </select>
+        <div class="row pb-2 align-items-center">
+            <div class="col">
+                <h1 class="page-title">First Hashed Bitcoin NFTs (2015-2019)</h1>
+            </div>
         </div>
 
-        <div>
-            <label class="visually-muted small mb-1" for="collectionFilter">Filter by collection</label>
-            <select id="collectionFilter" class="form-select form-select-sm bg-dark text-white border-secondary">
-                <option value="">All Collections</option>
-                <option value="David Sterry">David Sterry (weex)</option>
-                <option value="Stephan Vogler">Stephan Vogler</option>
-                <option value="BVAM">BVAM</option>
-                <option value="Spells Of Genesis">Spells Of Genesis</option>
-                <option value="Weird 'n Wild">Weird 'n Wild</option>
-                <option value="Unknown">Unknown</option>
-                <option value="Rare Pepe">Rare Pepe</option>
-                <option value="Rare Meme World">Rare Meme World</option>
-                <option value="Bitcorn Crops">Bitcorn Crops</option>
-                <option value="Kaleidoscope XCP">Kaleidoscope XCP</option>
-                <option value="Freeport">Freeport</option>
-            </select>
+        <div class="pb-3">
+            <h6>
+                ~99% of early Bitcoin NFTs lacked cryptographic proof linking them to the data/art they represented.
+                This table is about the ~1%.
+            </h6>
         </div>
-    </div>
 
-    <div class="table-wrap pb-4">
-        <table class="table table-dark table-striped table-bordered align-middle responsive-table">
-            <thead class="table-light">
-                <tr class="small">
-                    <th style="width: 7.5%;" class="text-center small">File</th>
-                    <th style="width: 10%;" class="text-center small">Hashed Datetime</th>
-                    <th style="width: 15%;" class="text-center small">Name(s)</th>
-                    <th style="width: 7.5%;" class="desktop-only text-center small">Supply</th>
-                    <th style="width: 7.5%;" class="desktop-only text-center small">Hash</th>
-                    <th style="width: 12.5%;" class="desktop-only text-center small">Project & Author</th>
-                    <th style="width: 7.5%;" class="desktop-only text-center small">Type</th>
-                    <th style="width: 2.5%;" class="desktop-only text-center small" aria-label="Status"></th>
-                    <th style="width: 25%;" class="desktop-only small">Notes</th>
-                </tr>
-            </thead>
-            <tbody>
-                {% for item in site.data['first-hashed-bitcoin-nfts'] %}
-                <tr class="small">
-                    <td class="text-center small artwork-cell">{{ item.file }}</td>
-                    <td class="text-center small datetime-cell" data-label="Hashed datetime">{{ item.datetime }}</td>
-                    <td class="text-center small name-cell" data-label="Name">{{ item.names }}</td>
-                    <td class="desktop-only text-center small">{{ item.supply }}</td>
-                    <td class="desktop-only text-center small">{{ item.hash }}</td>
-                    <td class="desktop-only text-center small">{{ item.project_author }}</td>
-                    <td class="desktop-only text-center small">{{ item.type }}</td>
-                    <td class="desktop-only text-center small status-cell" data-label="Status">{{ item.status }}</td>
-                    <td class="desktop-only small">{{ item.notes }}</td>
-                    <td class="mobile-meta">
-                        <p><strong>Status:</strong> {{ item.status }}</p>
-                        <p><strong>Supply:</strong> {{ item.supply }}</p>
-                        <p><strong>Hash:</strong> {{ item.hash }}</p>
-                        <p><strong>Project & Author:</strong> {{ item.project_author }}</p>
-                        <p><strong>Type:</strong> {{ item.type }}</p>
-                        <p><strong>Notes:</strong> {{ item.notes | default: "-" }}</p>
-                    </td>
-                </tr>
-                {% endfor %}
-            </tbody>
-        </table>
-    </div>
+        <div class="pb-3">
+            <small>
+                🔒 = supply locked. &nbsp; ✅ = asset hashed + matching file shown. &nbsp; 🔈 = broadcast hash (unlinked
+                to
+                asset). &nbsp; ⚠️ = non-matching file shown. &nbsp; 🚫 = file completely lost/unknown or other major
+                flaw.
+            </small>
+        </div>
+
+        <div class="filter-stack">
+            <div>
+                <label class="visually-muted small mb-1" for="yearFilter">Filter by year</label>
+                <select id="yearFilter" class="form-select form-select-sm bg-dark text-white border-secondary">
+                    <option value="">All Years</option>
+                    <option value="2015">2015</option>
+                    <option value="2016">2016</option>
+                    <option value="2017">2017</option>
+                    <option value="2018">2018</option>
+                    <option value="2019">2019</option>
+                </select>
+            </div>
+
+            <div>
+                <label class="visually-muted small mb-1" for="collectionFilter">Filter by collection</label>
+                <select id="collectionFilter" class="form-select form-select-sm bg-dark text-white border-secondary">
+                    <option value="">All Collections</option>
+                    <option value="David Sterry">David Sterry (weex)</option>
+                    <option value="Stephan Vogler">Stephan Vogler</option>
+                    <option value="BVAM">BVAM</option>
+                    <option value="Spells Of Genesis">Spells Of Genesis</option>
+                    <option value="Weird 'n Wild">Weird 'n Wild</option>
+                    <option value="Unknown">Unknown</option>
+                    <option value="Rare Pepe">Rare Pepe</option>
+                    <option value="Rare Meme World">Rare Meme World</option>
+                    <option value="Bitcorn Crops">Bitcorn Crops</option>
+                    <option value="Kaleidoscope XCP">Kaleidoscope XCP</option>
+                    <option value="Freeport">Freeport</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="table-wrap pb-4">
+            <table class="table table-dark table-striped table-bordered align-middle responsive-table">
+                <thead class="table-light">
+                    <tr class="small">
+                        <th style="width: 7.5%;" class="text-center small">File</th>
+                        <th style="width: 10%;" class="text-center small">Hashed Datetime</th>
+                        <th style="width: 15%;" class="text-center small">Name(s)</th>
+                        <th style="width: 7.5%;" class="desktop-only text-center small">Supply</th>
+                        <th style="width: 7.5%;" class="desktop-only text-center small">Hash</th>
+                        <th style="width: 12.5%;" class="desktop-only text-center small">Project & Author</th>
+                        <th style="width: 7.5%;" class="desktop-only text-center small">Type</th>
+                        <th style="width: 2.5%;" class="desktop-only text-center small" aria-label="Status"></th>
+                        <th style="width: 25%;" class="desktop-only small">Notes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for item in site.data['first-hashed-bitcoin-nfts'] %}
+                    <tr class="small">
+                        <td class="text-center small artwork-cell">{{ item.file }}</td>
+                        <td class="text-center small datetime-cell" data-label="Hashed datetime">{{ item.datetime }}
+                        </td>
+                        <td class="text-center small name-cell" data-label="Name">{{ item.names }}</td>
+                        <td class="desktop-only text-center small">{{ item.supply }}</td>
+                        <td class="desktop-only text-center small">{{ item.hash }}</td>
+                        <td class="desktop-only text-center small">{{ item.project_author }}</td>
+                        <td class="desktop-only text-center small">{{ item.type }}</td>
+                        <td class="desktop-only text-center small status-cell" data-label="Status">{{ item.status }}
+                        </td>
+                        <td class="desktop-only small">{{ item.notes }}</td>
+                        <td class="mobile-meta">
+                            <p><strong>Status:</strong> {{ item.status }}</p>
+                            <p><strong>Supply:</strong> {{ item.supply }}</p>
+                            <p><strong>Hash:</strong> {{ item.hash }}</p>
+                            <p><strong>Project & Author:</strong> {{ item.project_author }}</p>
+                            <p><strong>Type:</strong> {{ item.type }}</p>
+                            <p><strong>Notes:</strong> {{ item.notes | default: "-" }}</p>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
     </main>
 
     <script>
